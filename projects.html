@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="keywords" content="projects, portfolio, web development, coding, software, software development, software engineer">
+  <meta name="keywords" content="projects, portfolio, full-stack software engineering, web development, coding, software, software development, software engineer">
   <meta name="author" content="Harrison Daniel Chinomso">
-  <meta name="description" content="Explore Harrison Daniel's portfolio of web development projects. See my work and the technologies I've used.">
-  <title>Projects | Harrison Daniel Chinomso - Web Developer</title>
+  <meta name="description" content="Explore Harrison Daniel's full-stack software engineering projects, including TREKKA, portfolio work, e-commerce, catering, and UI/UX systems.">
+  <title>Projects | Harrison Daniel Chinomso - Full-Stack Software Engineer</title>
   
   <!-- Importing Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -100,7 +100,7 @@
             <div class="project-tech">
               <h4>Technologies Used:</h4>
               <div class="tech-tags">
-                <span>Html</Html></span>
+                <span>HTML</span>
                 <span>CSS</span>
                 <span>JavaScript</span>
                 <span>React</span>
@@ -120,7 +120,6 @@
             <a href="https://github.com/Daniel-code-OrbitForge/Personal-Organizer.git" class="btn btn-outline">
               <i class="fab fa-github"></i> View Code
             </a>
-            </a>
           </div>
         </div>
       </div>
@@ -138,7 +137,6 @@
         <div class="project-filters">
           <button class="filter-btn active" data-filter="all">All</button>
           <button class="filter-btn" data-filter="web">Web Apps</button>
-          <button class="filter-btn" data-filter="mobile">Mobile</button>
           <button class="filter-btn" data-filter="design">UI/UX</button>
         </div>
       </div>
@@ -147,13 +145,57 @@
         <!-- Project 1 -->
         <article class="project-card" data-category="web">
           <div class="project-content">
-            <h3 class="project-title">Portfolio Website</h3>
-            <p class="project-description">A modern, responsive portfolio website built with HTML, CSS, and JavaScript.</p>
+            <h3 class="project-title">TREKKA</h3>
+            <p class="project-description">A mobility infrastructure platform I founded to fix how people move across African cities and borders. TREKKA digitizes the informal, undocumented layer of intercity travel across markets like Nigeria and Ghana, where visibility, accountability, and reliable data are still missing.</p>
+            <p class="project-description">It started as a capstone project during a backend engineering scholarship, then grew into a larger platform I am building with a small team. The long-term vision is to become the infrastructure African transport runs on, extending beyond road into air and sea as a full transport company across the continent.</p>
+            <div class="project-features">
+              <h4>Platform Focus:</h4>
+              <ul>
+                <li>Operator tools for managing real transport businesses</li>
+                <li>Safer, more reliable booking flows for travelers</li>
+                <li>Structured data for routes, operators, and trips</li>
+                <li>Multi-tenant architecture with role-based access control</li>
+              </ul>
+            </div>
             <div class="project-tech-tags">
               <span>HTML5</span>
               <span>CSS3</span>
               <span>JavaScript</span>
-              <span>mediaQuery</span>
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>SQL</span>
+              <span>Redis</span>
+              <span>Multi-tenant RBAC</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/trekka-hq/trekka" class="btn btn-sm btn-primary">
+                <i class="fab fa-github"></i> Platform Repo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-category="web">
+          <div class="project-content">
+            <h3 class="project-title">Personal Portfolio & Blog</h3>
+            <p class="project-description">The portfolio you are viewing now, built as a responsive personal website for presenting my software projects, writing, technical interests, and contact channels in one place.</p>
+            <p class="project-description">I designed it to feel lightweight and easy to scan, with reusable sections for projects, blog posts, initiative details, contact information, legal pages, dark-mode support, and mobile navigation.</p>
+            <div class="project-features">
+              <h4>Project Focus:</h4>
+              <ul>
+                <li>Responsive layout across desktop, tablet, and mobile screens</li>
+                <li>Project showcase, blog archive, and individual article pages</li>
+                <li>Theme switching, navigation behavior, and scroll interactions</li>
+                <li>SEO-friendly page structure and consistent footer links</li>
+              </ul>
+            </div>
+            <div class="project-tech-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Media Queries</span>
+              <span>Responsive Design</span>
             </div>
             <div class="project-actions">
               <a href="https://harrisonjrn.netlify.app" class="btn btn-sm btn-primary">View Live</a>
@@ -162,62 +204,93 @@
           </div>
         </article>
         
-        <!-- Project 2 -->
+        <!-- Project 3 -->
         <article class="project-card" data-category="web">
           <div class="project-content">
-            <h3 class="project-title">E-commerce Platform</h3>
-            <p class="project-description">Full-featured online store with product catalog and payment integration.</p>
+            <h3 class="project-title">Men's Native Wear E-commerce Platform</h3>
+            <p class="project-description">A fashion e-commerce website built for Nigerian men's native wear, focused on helping customers browse traditional outfits, compare styles, and move from discovery to purchase with less friction.</p>
+            <p class="project-description">The project covered the core shopping experience: product listings, category browsing, item detail pages, cart behavior, checkout flow planning, and an admin-oriented structure for managing inventory and orders.</p>
+            <div class="project-features">
+              <h4>Project Focus:</h4>
+              <ul>
+                <li>Product catalog for native wear styles and outfit categories</li>
+                <li>Cart, checkout, and payment integration planning</li>
+                <li>Inventory and order-management thinking for the business side</li>
+                <li>Mobile-first browsing for customers shopping from phones</li>
+              </ul>
+            </div>
             <div class="project-tech-tags">
-              <span>Html</span>
+              <span>HTML</span>
               <span>CSS</span>
               <span>JavaScript</span>
               <span>Node.js</span>
-              <span>MySQl</span>
+              <span>MySQL</span>
               <span>Stripe</span>
             </div>
             <div class="project-actions">
-              <a href="#" class="btn btn-sm btn-primary">View Demo</a>
-              <a href="#" class="btn btn-sm btn-outline">GitHub</a>
-            </div>
-          </div>
-        </article>
-        
-        <!-- Project 3 -->
-        <article class="project-card" data-category="mobile">
-          <div class="project-content">
-            <h3 class="project-title">Professional Catering Website</h3>
-            <p class="project-description">A Professional Catering website </p>
-            <div class="project-tech-tags">
-              <span>React.js</span>
-              <span>Firebase</span>
-              <span>Node.js</span>
-            </div>
-            <div class="project-actions">
-              <a href="#" class="btn btn-sm btn-primary">View Demo</a>
-              <a href="#" class="btn btn-sm btn-outline">Case Study</a>
+              <span class="btn btn-sm btn-outline btn-disabled">Private / NDA</span>
             </div>
           </div>
         </article>
         
         <!-- Project 4 -->
+        <article class="project-card" data-category="web">
+          <div class="project-content">
+            <h3 class="project-title">Gloria's Kitchen Catering Website</h3>
+            <p class="project-description">A professional catering website for Gloria's Kitchen in Abia State, Nigeria, created to present their catering services, build trust with prospective clients, and make it easier for people to inquire about events.</p>
+            <p class="project-description">The site was shaped around the way a local catering business actually sells: clear service categories, food and event presentation, contact prompts, and a structure that supports weddings, corporate events, private parties, and custom catering jobs.</p>
+            <div class="project-features">
+              <h4>Project Focus:</h4>
+              <ul>
+                <li>Service presentation for different catering job types</li>
+                <li>Client-friendly inquiry flow for events and bookings</li>
+                <li>Responsive pages for mobile-first local discovery</li>
+                <li>Trust-building layout for a food and events business</li>
+              </ul>
+            </div>
+            <div class="project-tech-tags">
+              <span>React.js</span>
+              <span>Firebase</span>
+              <span>Node.js</span>
+              <span>Responsive UI</span>
+            </div>
+            <div class="project-actions">
+              <span class="btn btn-sm btn-outline btn-disabled">Private / NDA</span>
+            </div>
+          </div>
+        </article>
+        
+        <!-- Project 5 -->
         <article class="project-card" data-category="design">
           <div class="project-content">
-            <h3 class="project-title">UI/UX Design System</h3>
-            <p class="project-description">Comprehensive design system with reusable components and guidelines.</p>
+            <h3 class="project-title">UI/UX Design System & Product Interface Kit</h3>
+            <p class="project-description">A structured design system exercise focused on turning repeated interface patterns into reusable components, layout rules, and interaction states that could support faster product delivery.</p>
+            <p class="project-description">The work covered component thinking, design tokens, user flows, responsive behavior, and accessibility-minded UI decisions. It helped sharpen how I translate product requirements into consistent screens developers can actually build from.</p>
+            <div class="project-features">
+              <h4>Project Focus:</h4>
+              <ul>
+                <li>Reusable components for buttons, cards, forms, and navigation</li>
+                <li>Design tokens for spacing, color, typography, and states</li>
+                <li>User-flow mapping from entry points to key actions</li>
+                <li>Responsive and accessibility-aware interface decisions</li>
+              </ul>
+            </div>
             <div class="project-tech-tags">
+              <span>Figma</span>
               <span>React</span>
               <span>Storybook</span>
               <span>Design Tokens</span>
+              <span>Component Systems</span>
             </div>
             <div class="project-actions">
-              <a href="#" class="btn btn-sm btn-primary">View Prototype</a>
-              <a href="#" class="btn btn-sm btn-outline">Case Study</a>
+              <span class="btn btn-sm btn-outline btn-disabled">Private / NDA</span>
             </div>
           </div>
         </article>
       </div>
       
       <div class="text-center" style="margin-top: 4rem;">
+        <p class="github-projects-note">Heads up: this portfolio does not include every project I have worked on. TREKKA and this portfolio have public GitHub links, while some selected client and collaboration projects are summarized without repositories because of non-disclosure agreements, private ownership, or lost repo access. Visit my GitHub to see more of my public work.</p>
         <a href="https://github.com/Daniel-code-OrbitForge" class="btn btn-primary">
           <i class="fab fa-github"></i> View More on GitHub
         </a>
@@ -246,7 +319,7 @@
           <div class="social-links">
             <a href="https://github.com/Daniel-code-OrbitForge" aria-label="GitHub" class="social-link"><i class="fab fa-github"></i></a>
             <a href="https://www.linkedin.com/in/harrison-daniel-36bb84378" aria-label="LinkedIn" class="social-link"><i class="fab fa-linkedin-in"></i></a>
-            <a href="https://x.com/DanielH62532053" aria-label="Twitter" class="social-link"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://x.com/harrisondaniel_" aria-label="Twitter" class="social-link"><i class="fab fa-x-twitter"></i></a>
             <a href="https://www.facebook.com/Harrison.c.daniel" aria-label="Facebook" class="social-link"><i class="fab fa-facebook"></i></a>
           </div>
         </div>
@@ -315,7 +388,7 @@
     
     // Project filter functionality
     const filterButtons = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('.project-card');
+    const projectCards = document.querySelectorAll('.projects-grid .project-card');
     
     filterButtons.forEach(button => {
       button.addEventListener('click', () => {

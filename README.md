@@ -181,7 +181,7 @@ I’d love to connect! Whether it’s for **collaboration, research,internship o
 ### Social Profiles
 - [GitHub](https://github.com/Daniel-code-OrbitForge)  
 - [LinkedIn](https://www.linkedin.com/in/harrison-daniel-36bb84378)  
-- [Twitter / X](https://x.com/DanielH62532053)  
+- [Twitter / X](https://x.com/harrisondaniel_)
 - [Facebook](https://www.facebook.com/Harrison.c.daniel)  
 
 I’m always open to professional conversations, networking, and sharing ideas.  

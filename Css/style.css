@@ -166,6 +166,21 @@ a:hover {
   font-size: 0.875rem;
 }
 
+.btn-disabled,
+.btn-disabled:hover {
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  cursor: not-allowed;
+  opacity: 0.75;
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-disabled::before {
+  display: none;
+}
+
 .btn-icon {
   display: inline-flex;
   align-items: center;
@@ -659,6 +674,12 @@ body.dark .form-card textarea {
   transform: translateY(0);
 }
 
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
 .back-to-top:hover {
   transform: translateY(-5px) !important;
   box-shadow: 0 6px 20px rgba(99, 102, 241, 0.3);
@@ -935,6 +956,34 @@ footer p {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
+}
+
+.project-tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.project-tech-tags span {
+  background: var(--bg-color);
+  color: var(--text-color);
+  padding: 0.25rem 0.75rem;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border: 1px solid var(--border-color);
+}
+
+.github-projects-note {
+  max-width: 760px;
+  margin: 0 auto 1.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: var(--card-bg);
+  box-shadow: 0 8px 20px var(--shadow-color);
+  font-size: 0.95rem;
 }
 
 /* Projects Grid */
@@ -1267,6 +1316,12 @@ footer p {
 }
 
 .back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top.show {
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
